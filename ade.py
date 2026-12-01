@@ -1491,8 +1491,8 @@ def bloodhound(r, f, d, u, p, k):
             time.sleep(5)
         
     # If the loop finishes without returning, all attempts failed — try bloodyAD fallback
-    print_status("\n[!!!] BLOODHOUND-CE-PYTHON FAILED (all attempts) [!!!]")
-    print_status("[*] Falling back to bloodyAD for BloodHound data collection...")
+    print_status("\nbloodhound-ce-python failed")
+    print_status("[*] Trying bloodyAD for BloodHound data collection...")
 
     kerberos_flag = "-k" if k else ""
     bloody_cmd = f"bloodyAD -u {shlex.quote(u)} -p {shlex.quote(p)} {kerberos_flag} -d {shlex.quote(d)} --host {shlex.quote(r)} get bloodhound".strip()
