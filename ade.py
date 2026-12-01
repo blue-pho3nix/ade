@@ -1497,10 +1497,10 @@ def bloodhound(r, f, d, u, p, k):
     kerberos_flag = "-k" if k else ""
     bloody_cmd = f"bloodyAD -u {shlex.quote(u)} -p {shlex.quote(p)} {kerberos_flag} -d {shlex.quote(d)} --host {shlex.quote(r)} get bloodhound".strip()
 
-    _, bloody_rc = run_command(bloody_cmd, "BloodHound collection via bloodyAD (fallback)", is_shell_command=True, capture_output=True)
+    _, bloody_rc = run_command(bloody_cmd, "BloodHound collection via bloodyAD", is_shell_command=True, capture_output=True)
 
     if bloody_rc == 0:
-        print_status("\n[+] bloodyAD BloodHound collection succeeded (fallback).")
+        print_status("\n[+] bloodyAD BloodHound collection succeeded!")
     else:
         print_status("\n[!!!] BLOODHOUND FAILURE — BOTH METHODS FAILED [!!!]")
         print_status("[-] bloodhound-ce-python and bloodyAD both failed.")
