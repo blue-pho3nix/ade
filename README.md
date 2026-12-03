@@ -86,3 +86,4 @@ ade -r <box-ip> -u <user> -p <password>
 
 ## TODO
 - [ ] Add additional improvements and features as needed
+- [ ] Add Pass the hash (PtH)
