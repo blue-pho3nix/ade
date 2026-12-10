@@ -1666,12 +1666,12 @@ def main():
         else:
             print_status("\n[!] Skipping AS-REP Roasting, as it requires domain discovery.")
              # Still attempt user:user spray
-             if not args.username or not args.password:
-                 if os.path.exists(USERS_FILE):
-                     policy = get_password_policy(args.rhosts)
-                     try_user_file(USERS_FILE, args.rhosts, note="Attempt user:user", policy=policy)
-                 else:
-                     print_status(f"[INFO] '{USERS_FILE}' not found — cannot spray user:user.")
+            if not args.username or not args.password:
+                if os.path.exists(USERS_FILE):
+                    policy = get_password_policy(args.rhosts)
+                    try_user_file(USERS_FILE, args.rhosts, note="Attempt user:user", policy=policy)
+                else:
+                    print_status(f"[INFO] '{USERS_FILE}' not found — cannot spray user:user.")
 
         # Authenticated-only follow-ups
         if not args.username or not args.password:
